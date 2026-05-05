@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exam Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="home">
+  <h1>Exam Portal</h1>
+  <button onclick="startExam()">Start Exam</button>
+</div>
+
+<div id="exam" class="hidden">
+  <div class="top-bar">
+    <h2 id="timer">Time: 180:00</h2>
+    <button onclick="submitExam()">Submit</button>
+  </div>
+
+  <div class="layout">
+    <div class="left">
+      <h3 id="sectionTitle"></h3>
+      <div id="questionBox"></div>
+
+      <div class="controls">
+        <button onclick="markReview()">Mark for Review</button>
+        <button onclick="prevQ()">Previous</button>
+        <button onclick="nextQ()">Next</button>
+      </div>
+    </div>
+
+    <div class="right">
+      <h3>Question Palette</h3>
+      <div id="palette"></div>
+    </div>
+  </div>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="score"></h2>
+  <button onclick="showReview()">Review Answers</button>
+</div>
+
+<div id="review" class="hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

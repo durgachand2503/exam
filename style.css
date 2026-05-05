@@ -1,0 +1,24 @@
+
+body { font-family: Arial; background:#f4f4f4; }
+.hidden { display:none; }
+
+.top-bar {
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+}
+
+.layout { display:flex; }
+
+.left { width:70%; }
+.right { width:30%; background:#eee; padding:10px; }
+
+#palette button {
+  width:40px;
+  height:40px;
+  margin:5px;
+}
+
+.answered { background:green; color:white; }
+.not-answered { background:red; color:white; }
+.review { background:orange; color:white; }
